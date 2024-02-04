@@ -1,4 +1,4 @@
-
+# Main considerations
 
 In the optical propagation calculations we describe evolution of electromagnetic field from a state defined at some time and space region to another state, that this field takes after some time and in a different space region.
 
