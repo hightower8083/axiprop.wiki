@@ -1,0 +1,1 @@
+This wiki page is work-in-progress and may contain typos and inconsistencies. Wiki will contain summary of main equations, simulation objects and code examples
